@@ -2,11 +2,11 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
 {
-   
-    public Vector2 moveInput;
+
     public InputAction moveAction;
-    public float xRange = 10;
+    public Vector2 moveInput;
     public float speed = 10.0f;
+    public float xRange = 10.0f;
     public GameObject projectilePrefab;
     public InputAction fireAction;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -33,7 +33,7 @@ public class PlayerController : MonoBehaviour
         if (fireAction.triggered)
         {
             // Launch a projectile from the player
-            Instantiate(projectilePrefab, transform.transform.position, projectilePrefab.transform.rotation);
+            Instantiate(projectilePrefab, transform.position, projectilePrefab.transform.rotation);
         }   
         transform.Translate(Vector3.right * moveInput.x * Time.deltaTime * speed);
     }
