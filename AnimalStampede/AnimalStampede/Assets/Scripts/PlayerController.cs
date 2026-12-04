@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
 {
-
+   
     public InputAction moveAction;
     public Vector2 moveInput;
     public float speed = 10.0f;
